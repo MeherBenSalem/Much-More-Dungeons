@@ -1,5 +1,13 @@
 # Patch notes
 
+## 2.0.2
+
+- Cursed Keep spawner mobs now despawn like other hostile mobs, Cursed Warriors no longer carry endless Poison and
+  Regeneration, and the Keep's zombies burn in daylight instead of piling up outside. Applies to newly generated
+  Cursed Keeps.
+
+Full notes: [patchnotes/2.0.2.md](patchnotes/2.0.2.md).
+
 ## 2.0.1
 
 - Dungeon spawners now spawn mobs: the rooms' lights kept 36 of 45 spawners from ever spawning (Overworld monsters

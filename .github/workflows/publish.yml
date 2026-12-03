@@ -16,8 +16,8 @@
 # Repo variable: CURSEFORGE_ID
 # The existing Modrinth project stays up as it is but gets no new versions.
 #
-# Prove it first:  gh workflow run publish.yml -f version=2.0.1 -f dry_run=true
-# Release:         gh workflow run publish.yml -f version=2.0.1   (or: git tag v2.0.1 && git push origin v2.0.1)
+# Prove it first:  gh workflow run publish.yml -f version=2.0.2 -f dry_run=true
+# Release:         gh workflow run publish.yml -f version=2.0.2   (or: git tag v2.0.2 && git push origin v2.0.2)
 
 name: Publish
 
